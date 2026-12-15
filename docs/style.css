@@ -1,0 +1,73 @@
+:root {
+  --bg: #0d1117;
+  --card: #161b22;
+  --borda: #30363d;
+  --texto: #e6edf3;
+  --fraco: #8b949e;
+  --casa: #338ced;      /* série 1 (azul) */
+  --fora: #e76624;      /* série 2 (laranja) */
+  --cap: #eb6263;       /* destaque Athletico */
+  --faixa: rgba(139, 148, 158, 0.16);
+  --mono: "JetBrains Mono", Consolas, monospace;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: var(--bg); color: var(--texto); font-family: "Inter", system-ui, sans-serif; line-height: 1.6; }
+main { max-width: 980px; margin: 0 auto; padding: 56px 16px 40px; }
+a { color: var(--casa); }
+
+.kicker { font-family: var(--mono); font-size: .8rem; color: var(--fraco); text-transform: lowercase; letter-spacing: .02em; }
+.kicker.vermelho { color: var(--cap); }
+h1 { font-size: clamp(1.9rem, 5vw, 3rem); line-height: 1.15; font-weight: 800; margin: 8px 0 16px; letter-spacing: -.02em; }
+h1 span { color: var(--casa); }
+h2 { font-size: 1.5rem; margin-bottom: 8px; letter-spacing: -.01em; }
+h3 { font-size: 1rem; margin: 28px 0 10px; color: var(--fraco); font-weight: 500; }
+.lead { font-size: 1.1rem; color: var(--fraco); max-width: 65ch; }
+.bloco p { color: var(--fraco); max-width: 70ch; }
+.bloco p strong, .lead strong { color: var(--texto); }
+
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin: 36px 0 8px; }
+.kpi { background: var(--card); border: 1px solid var(--borda); border-radius: 10px; padding: 18px; }
+.kpi .rotulo { font-size: .85rem; color: var(--fraco); }
+.kpi .valores { display: flex; align-items: baseline; gap: 10px; margin-top: 6px; }
+.kpi .v { font-size: 1.9rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.kpi .vs { color: var(--fraco); font-size: .85rem; }
+.kpi .v2 { font-size: 1.2rem; font-weight: 600; color: var(--fraco); font-variant-numeric: tabular-nums; }
+.kpi .sub { font-size: .78rem; color: var(--fraco); margin-top: 2px; }
+
+.bloco { margin-top: 64px; }
+.destaque { border-top: 3px solid var(--cap); padding-top: 28px; }
+
+.legenda { display: flex; flex-wrap: wrap; gap: 18px; margin: 18px 0 8px; font-size: .85rem; color: var(--fraco); }
+.legenda span { display: inline-flex; align-items: center; gap: 6px; }
+.cor { display: inline-block; width: 14px; height: 3px; border-radius: 2px; }
+.cor.casa { background: var(--casa); }
+.cor.fora { background: var(--fora); }
+.cor.faixa { height: 12px; width: 14px; background: var(--faixa); border: 1px solid var(--borda); }
+
+.grafico { position: relative; height: 300px; margin-top: 8px; }
+.grafico.alto { height: 340px; }
+.grafico.ranking { height: 620px; margin-top: 18px; }
+
+details { margin-top: 12px; }
+summary { cursor: pointer; color: var(--fraco); font-family: var(--mono); font-size: .8rem; }
+.tabela { overflow-x: auto; margin-top: 10px; border: 1px solid var(--borda); border-radius: 8px; }
+table { width: 100%; border-collapse: collapse; font-size: .88rem; font-variant-numeric: tabular-nums; }
+th { text-align: left; background: var(--card); color: var(--fraco); font-weight: 500; padding: 8px 12px; font-size: .8rem; white-space: nowrap; }
+td { padding: 7px 12px; border-top: 1px solid var(--borda); white-space: nowrap; }
+td.num, th.num { text-align: right; }
+tr.realce td { color: var(--cap); font-weight: 600; }
+.pos { color: #3fb950; } .neg { color: var(--cap); }
+
+.nota { font-size: .8rem; margin-top: 8px; }
+.conclusao { margin-top: 18px; padding: 16px 18px; background: var(--card); border-left: 3px solid var(--cap); border-radius: 6px; }
+
+.metodo ol { margin: 14px 0 0 20px; color: var(--fraco); display: grid; gap: 6px; max-width: 70ch; }
+.metodo li strong { color: var(--texto); }
+code { font-family: var(--mono); font-size: .85em; background: var(--card); padding: 1px 5px; border-radius: 4px; }
+
+footer { margin-top: 64px; padding-top: 20px; border-top: 1px solid var(--borda); color: var(--fraco); font-size: .85rem; font-family: var(--mono); }
+
+@media (max-width: 600px) {
+  main { padding-top: 32px; }
+  .grafico.ranking { height: 700px; }
+}

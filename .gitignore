@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+.pytest_cache/
+# Dados brutos e banco são gerados pelo pipeline (python pipeline.py)
+dados/

@@ -1,0 +1,693 @@
+{
+ "resumo": {
+  "jogos": 8785,
+  "primeira_temporada": 2003,
+  "ultima_temporada": 2024,
+  "pct_vitoria_mandante": 49.6,
+  "pct_empate": 26.4,
+  "pct_vitoria_visitante": 24.0,
+  "gols_mandante_por_jogo": 1.54,
+  "gols_visitante_por_jogo": 1.03,
+  "pontos_mandante_por_jogo": 1.75,
+  "pontos_visitante_por_jogo": 0.98
+ },
+ "por_temporada": [
+  {
+   "temporada": 2003,
+   "jogos": 552,
+   "sem_publico": 0,
+   "pct_vitoria_mandante": 53.8,
+   "pct_empate": 25.7,
+   "pct_vitoria_visitante": 20.5,
+   "gols_mandante_por_jogo": 1.78,
+   "gols_visitante_por_jogo": 1.11,
+   "pontos_mandante_por_jogo": 1.87,
+   "pontos_visitante_por_jogo": 0.87
+  },
+  {
+   "temporada": 2004,
+   "jogos": 552,
+   "sem_publico": 0,
+   "pct_vitoria_mandante": 52.2,
+   "pct_empate": 25.4,
+   "pct_vitoria_visitante": 22.5,
+   "gols_mandante_por_jogo": 1.72,
+   "gols_visitante_por_jogo": 1.07,
+   "pontos_mandante_por_jogo": 1.82,
+   "pontos_visitante_por_jogo": 0.93
+  },
+  {
+   "temporada": 2005,
+   "jogos": 462,
+   "sem_publico": 0,
+   "pct_vitoria_mandante": 50.9,
+   "pct_empate": 22.1,
+   "pct_vitoria_visitante": 27.1,
+   "gols_mandante_por_jogo": 1.8,
+   "gols_visitante_por_jogo": 1.33,
+   "pontos_mandante_por_jogo": 1.75,
+   "pontos_visitante_por_jogo": 1.03
+  },
+  {
+   "temporada": 2006,
+   "jogos": 380,
+   "sem_publico": 0,
+   "pct_vitoria_mandante": 50.3,
+   "pct_empate": 25.5,
+   "pct_vitoria_visitante": 24.2,
+   "gols_mandante_por_jogo": 1.59,
+   "gols_visitante_por_jogo": 1.12,
+   "pontos_mandante_por_jogo": 1.76,
+   "pontos_visitante_por_jogo": 0.98
+  },
+  {
+   "temporada": 2007,
+   "jogos": 380,
+   "sem_publico": 0,
+   "pct_vitoria_mandante": 50.5,
+   "pct_empate": 23.7,
+   "pct_vitoria_visitante": 25.8,
+   "gols_mandante_por_jogo": 1.67,
+   "gols_visitante_por_jogo": 1.09,
+   "pontos_mandante_por_jogo": 1.75,
+   "pontos_visitante_por_jogo": 1.01
+  },
+  {
+   "temporada": 2008,
+   "jogos": 380,
+   "sem_publico": 0,
+   "pct_vitoria_mandante": 54.7,
+   "pct_empate": 25.3,
+   "pct_vitoria_visitante": 20.0,
+   "gols_mandante_por_jogo": 1.73,
+   "gols_visitante_por_jogo": 0.99,
+   "pontos_mandante_por_jogo": 1.89,
+   "pontos_visitante_por_jogo": 0.85
+  },
+  {
+   "temporada": 2009,
+   "jogos": 380,
+   "sem_publico": 0,
+   "pct_vitoria_mandante": 51.3,
+   "pct_empate": 26.8,
+   "pct_vitoria_visitante": 21.8,
+   "gols_mandante_por_jogo": 1.73,
+   "gols_visitante_por_jogo": 1.14,
+   "pontos_mandante_por_jogo": 1.81,
+   "pontos_visitante_por_jogo": 0.92
+  },
+  {
+   "temporada": 2010,
+   "jogos": 380,
+   "sem_publico": 0,
+   "pct_vitoria_mandante": 47.1,
+   "pct_empate": 31.1,
+   "pct_vitoria_visitante": 21.8,
+   "gols_mandante_por_jogo": 1.53,
+   "gols_visitante_por_jogo": 1.04,
+   "pontos_mandante_por_jogo": 1.72,
+   "pontos_visitante_por_jogo": 0.97
+  },
+  {
+   "temporada": 2011,
+   "jogos": 380,
+   "sem_publico": 0,
+   "pct_vitoria_mandante": 48.4,
+   "pct_empate": 27.6,
+   "pct_vitoria_visitante": 23.9,
+   "gols_mandante_por_jogo": 1.61,
+   "gols_visitante_por_jogo": 1.07,
+   "pontos_mandante_por_jogo": 1.73,
+   "pontos_visitante_por_jogo": 0.99
+  },
+  {
+   "temporada": 2012,
+   "jogos": 380,
+   "sem_publico": 0,
+   "pct_vitoria_mandante": 48.2,
+   "pct_empate": 27.6,
+   "pct_vitoria_visitante": 24.2,
+   "gols_mandante_por_jogo": 1.47,
+   "gols_visitante_por_jogo": 1.0,
+   "pontos_mandante_por_jogo": 1.72,
+   "pontos_visitante_por_jogo": 1.0
+  },
+  {
+   "temporada": 2013,
+   "jogos": 380,
+   "sem_publico": 0,
+   "pct_vitoria_mandante": 48.4,
+   "pct_empate": 28.4,
+   "pct_vitoria_visitante": 23.2,
+   "gols_mandante_por_jogo": 1.47,
+   "gols_visitante_por_jogo": 0.99,
+   "pontos_mandante_por_jogo": 1.74,
+   "pontos_visitante_por_jogo": 0.98
+  },
+  {
+   "temporada": 2014,
+   "jogos": 380,
+   "sem_publico": 0,
+   "pct_vitoria_mandante": 51.8,
+   "pct_empate": 24.2,
+   "pct_vitoria_visitante": 23.9,
+   "gols_mandante_por_jogo": 1.42,
+   "gols_visitante_por_jogo": 0.84,
+   "pontos_mandante_por_jogo": 1.8,
+   "pontos_visitante_por_jogo": 0.96
+  },
+  {
+   "temporada": 2015,
+   "jogos": 380,
+   "sem_publico": 0,
+   "pct_vitoria_mandante": 52.6,
+   "pct_empate": 23.9,
+   "pct_vitoria_visitante": 23.4,
+   "gols_mandante_por_jogo": 1.46,
+   "gols_visitante_por_jogo": 0.9,
+   "pontos_mandante_por_jogo": 1.82,
+   "pontos_visitante_por_jogo": 0.94
+  },
+  {
+   "temporada": 2016,
+   "jogos": 379,
+   "sem_publico": 0,
+   "pct_vitoria_mandante": 53.3,
+   "pct_empate": 24.8,
+   "pct_vitoria_visitante": 21.9,
+   "gols_mandante_por_jogo": 1.49,
+   "gols_visitante_por_jogo": 0.92,
+   "pontos_mandante_por_jogo": 1.85,
+   "pontos_visitante_por_jogo": 0.91
+  },
+  {
+   "temporada": 2017,
+   "jogos": 380,
+   "sem_publico": 0,
+   "pct_vitoria_mandante": 43.9,
+   "pct_empate": 27.1,
+   "pct_vitoria_visitante": 28.9,
+   "gols_mandante_por_jogo": 1.38,
+   "gols_visitante_por_jogo": 1.04,
+   "pontos_mandante_por_jogo": 1.59,
+   "pontos_visitante_por_jogo": 1.14
+  },
+  {
+   "temporada": 2018,
+   "jogos": 380,
+   "sem_publico": 0,
+   "pct_vitoria_mandante": 53.2,
+   "pct_empate": 28.9,
+   "pct_vitoria_visitante": 17.9,
+   "gols_mandante_por_jogo": 1.38,
+   "gols_visitante_por_jogo": 0.79,
+   "pontos_mandante_por_jogo": 1.88,
+   "pontos_visitante_por_jogo": 0.83
+  },
+  {
+   "temporada": 2019,
+   "jogos": 380,
+   "sem_publico": 0,
+   "pct_vitoria_mandante": 48.4,
+   "pct_empate": 25.8,
+   "pct_vitoria_visitante": 25.8,
+   "gols_mandante_por_jogo": 1.38,
+   "gols_visitante_por_jogo": 0.92,
+   "pontos_mandante_por_jogo": 1.71,
+   "pontos_visitante_por_jogo": 1.03
+  },
+  {
+   "temporada": 2020,
+   "jogos": 380,
+   "sem_publico": 1,
+   "pct_vitoria_mandante": 45.0,
+   "pct_empate": 28.4,
+   "pct_vitoria_visitante": 26.6,
+   "gols_mandante_por_jogo": 1.41,
+   "gols_visitante_por_jogo": 1.07,
+   "pontos_mandante_por_jogo": 1.63,
+   "pontos_visitante_por_jogo": 1.08
+  },
+  {
+   "temporada": 2021,
+   "jogos": 380,
+   "sem_publico": 0,
+   "pct_vitoria_mandante": 45.8,
+   "pct_empate": 29.7,
+   "pct_vitoria_visitante": 24.5,
+   "gols_mandante_por_jogo": 1.27,
+   "gols_visitante_por_jogo": 0.94,
+   "pontos_mandante_por_jogo": 1.67,
+   "pontos_visitante_por_jogo": 1.03
+  },
+  {
+   "temporada": 2022,
+   "jogos": 380,
+   "sem_publico": 0,
+   "pct_vitoria_mandante": 44.2,
+   "pct_empate": 28.4,
+   "pct_vitoria_visitante": 27.4,
+   "gols_mandante_por_jogo": 1.41,
+   "gols_visitante_por_jogo": 0.98,
+   "pontos_mandante_por_jogo": 1.61,
+   "pontos_visitante_por_jogo": 1.11
+  },
+  {
+   "temporada": 2023,
+   "jogos": 380,
+   "sem_publico": 0,
+   "pct_vitoria_mandante": 46.8,
+   "pct_empate": 25.8,
+   "pct_vitoria_visitante": 27.4,
+   "gols_mandante_por_jogo": 1.42,
+   "gols_visitante_por_jogo": 1.07,
+   "pontos_mandante_por_jogo": 1.66,
+   "pontos_visitante_por_jogo": 1.08
+  },
+  {
+   "temporada": 2024,
+   "jogos": 380,
+   "sem_publico": 0,
+   "pct_vitoria_mandante": 47.4,
+   "pct_empate": 26.6,
+   "pct_vitoria_visitante": 26.1,
+   "gols_mandante_por_jogo": 1.41,
+   "gols_visitante_por_jogo": 1.03,
+   "pontos_mandante_por_jogo": 1.69,
+   "pontos_visitante_por_jogo": 1.05
+  }
+ ],
+ "por_time": [
+  {
+   "time": "Athletico-PR",
+   "temporadas": 21,
+   "jogos_casa": 409,
+   "aprov_casa": 64.4,
+   "aprov_fora": 30.0,
+   "diferenca": 34.4,
+   "posicao": 1
+  },
+  {
+   "time": "Sport",
+   "temporadas": 11,
+   "jogos_casa": 209,
+   "aprov_casa": 55.7,
+   "aprov_fora": 24.1,
+   "diferenca": 31.6,
+   "posicao": 2
+  },
+  {
+   "time": "Gremio",
+   "temporadas": 20,
+   "jogos_casa": 388,
+   "aprov_casa": 66.0,
+   "aprov_fora": 35.2,
+   "diferenca": 30.8,
+   "posicao": 3
+  },
+  {
+   "time": "Coritiba",
+   "temporadas": 15,
+   "jogos_casa": 295,
+   "aprov_casa": 55.7,
+   "aprov_fora": 25.4,
+   "diferenca": 30.3,
+   "posicao": 4
+  },
+  {
+   "time": "Juventude",
+   "temporadas": 8,
+   "jogos_casa": 162,
+   "aprov_casa": 53.7,
+   "aprov_fora": 23.7,
+   "diferenca": 30.0,
+   "posicao": 5
+  },
+  {
+   "time": "Santos",
+   "temporadas": 21,
+   "jogos_casa": 409,
+   "aprov_casa": 64.9,
+   "aprov_fora": 35.9,
+   "diferenca": 29.0,
+   "posicao": 6
+  },
+  {
+   "time": "Internacional",
+   "temporadas": 21,
+   "jogos_casa": 409,
+   "aprov_casa": 66.7,
+   "aprov_fora": 38.0,
+   "diferenca": 28.7,
+   "posicao": 7
+  },
+  {
+   "time": "Fortaleza",
+   "temporadas": 9,
+   "jogos_casa": 177,
+   "aprov_casa": 57.8,
+   "aprov_fora": 30.9,
+   "diferenca": 26.9,
+   "posicao": 8
+  },
+  {
+   "time": "Ponte Preta",
+   "temporadas": 9,
+   "jogos_casa": 181,
+   "aprov_casa": 53.2,
+   "aprov_fora": 26.5,
+   "diferenca": 26.7,
+   "posicao": 9
+  },
+  {
+   "time": "Vitoria",
+   "temporadas": 11,
+   "jogos_casa": 217,
+   "aprov_casa": 52.4,
+   "aprov_fora": 26.7,
+   "diferenca": 25.7,
+   "posicao": 10
+  },
+  {
+   "time": "Goias",
+   "temporadas": 15,
+   "jogos_casa": 295,
+   "aprov_casa": 56.3,
+   "aprov_fora": 30.6,
+   "diferenca": 25.7,
+   "posicao": 11
+  },
+  {
+   "time": "Sao Paulo",
+   "temporadas": 22,
+   "jogos_casa": 428,
+   "aprov_casa": 66.4,
+   "aprov_fora": 41.4,
+   "diferenca": 25.0,
+   "posicao": 12
+  },
+  {
+   "time": "Bahia",
+   "temporadas": 12,
+   "jogos_casa": 232,
+   "aprov_casa": 52.3,
+   "aprov_fora": 27.4,
+   "diferenca": 24.9,
+   "posicao": 13
+  },
+  {
+   "time": "Atletico-MG",
+   "temporadas": 21,
+   "jogos_casa": 409,
+   "aprov_casa": 62.3,
+   "aprov_fora": 37.7,
+   "diferenca": 24.6,
+   "posicao": 14
+  },
+  {
+   "time": "Corinthians",
+   "temporadas": 21,
+   "jogos_casa": 409,
+   "aprov_casa": 63.6,
+   "aprov_fora": 39.4,
+   "diferenca": 24.2,
+   "posicao": 15
+  },
+  {
+   "time": "Figueirense",
+   "temporadas": 11,
+   "jogos_casa": 219,
+   "aprov_casa": 53.9,
+   "aprov_fora": 29.8,
+   "diferenca": 24.1,
+   "posicao": 16
+  },
+  {
+   "time": "Vasco",
+   "temporadas": 17,
+   "jogos_casa": 333,
+   "aprov_casa": 54.4,
+   "aprov_fora": 31.9,
+   "diferenca": 22.5,
+   "posicao": 17
+  },
+  {
+   "time": "Fluminense",
+   "temporadas": 22,
+   "jogos_casa": 428,
+   "aprov_casa": 58.8,
+   "aprov_fora": 36.6,
+   "diferenca": 22.2,
+   "posicao": 18
+  },
+  {
+   "time": "Palmeiras",
+   "temporadas": 20,
+   "jogos_casa": 386,
+   "aprov_casa": 65.0,
+   "aprov_fora": 42.9,
+   "diferenca": 22.1,
+   "posicao": 19
+  },
+  {
+   "time": "Cruzeiro",
+   "temporadas": 19,
+   "jogos_casa": 371,
+   "aprov_casa": 61.6,
+   "aprov_fora": 39.8,
+   "diferenca": 21.8,
+   "posicao": 20
+  },
+  {
+   "time": "Flamengo",
+   "temporadas": 22,
+   "jogos_casa": 428,
+   "aprov_casa": 63.5,
+   "aprov_fora": 41.9,
+   "diferenca": 21.6,
+   "posicao": 21
+  },
+  {
+   "time": "Botafogo-RJ",
+   "temporadas": 19,
+   "jogos_casa": 367,
+   "aprov_casa": 56.2,
+   "aprov_fora": 35.5,
+   "diferenca": 20.7,
+   "posicao": 22
+  },
+  {
+   "time": "Atletico-GO",
+   "temporadas": 8,
+   "jogos_casa": 152,
+   "aprov_casa": 41.7,
+   "aprov_fora": 29.6,
+   "diferenca": 12.1,
+   "posicao": 23
+  }
+ ],
+ "athletico_por_temporada": [
+  {
+   "temporada": 2003,
+   "aprov_casa": 66.7,
+   "aprov_fora": 21.7,
+   "pontos": 61,
+   "saldo": -5
+  },
+  {
+   "temporada": 2004,
+   "aprov_casa": 76.8,
+   "aprov_fora": 47.8,
+   "pontos": 86,
+   "saldo": 37
+  },
+  {
+   "temporada": 2005,
+   "aprov_casa": 69.8,
+   "aprov_fora": 27.0,
+   "pontos": 61,
+   "saldo": 9
+  },
+  {
+   "temporada": 2006,
+   "aprov_casa": 52.6,
+   "aprov_fora": 31.6,
+   "pontos": 48,
+   "saldo": -1
+  },
+  {
+   "temporada": 2007,
+   "aprov_casa": 68.4,
+   "aprov_fora": 26.3,
+   "pontos": 54,
+   "saldo": 1
+  },
+  {
+   "temporada": 2008,
+   "aprov_casa": 63.2,
+   "aprov_fora": 15.8,
+   "pontos": 45,
+   "saldo": -9
+  },
+  {
+   "temporada": 2009,
+   "aprov_casa": 57.9,
+   "aprov_fora": 26.3,
+   "pontos": 48,
+   "saldo": -7
+  },
+  {
+   "temporada": 2010,
+   "aprov_casa": 73.7,
+   "aprov_fora": 31.6,
+   "pontos": 60,
+   "saldo": -2
+  },
+  {
+   "temporada": 2011,
+   "aprov_casa": 56.1,
+   "aprov_fora": 15.8,
+   "pontos": 41,
+   "saldo": -17
+  },
+  {
+   "temporada": 2013,
+   "aprov_casa": 77.2,
+   "aprov_fora": 35.1,
+   "pontos": 64,
+   "saldo": 16
+  },
+  {
+   "temporada": 2014,
+   "aprov_casa": 61.4,
+   "aprov_fora": 33.3,
+   "pontos": 54,
+   "saldo": 1
+  },
+  {
+   "temporada": 2015,
+   "aprov_casa": 57.9,
+   "aprov_fora": 31.6,
+   "pontos": 51,
+   "saldo": -5
+  },
+  {
+   "temporada": 2016,
+   "aprov_casa": 84.2,
+   "aprov_fora": 15.8,
+   "pontos": 57,
+   "saldo": 6
+  },
+  {
+   "temporada": 2017,
+   "aprov_casa": 50.9,
+   "aprov_fora": 38.6,
+   "pontos": 51,
+   "saldo": 2
+  },
+  {
+   "temporada": 2018,
+   "aprov_casa": 77.2,
+   "aprov_fora": 22.8,
+   "pontos": 57,
+   "saldo": 17
+  },
+  {
+   "temporada": 2019,
+   "aprov_casa": 68.4,
+   "aprov_fora": 43.9,
+   "pontos": 64,
+   "saldo": 19
+  },
+  {
+   "temporada": 2020,
+   "aprov_casa": 56.1,
+   "aprov_fora": 36.8,
+   "pontos": 53,
+   "saldo": 2
+  },
+  {
+   "temporada": 2021,
+   "aprov_casa": 50.9,
+   "aprov_fora": 31.6,
+   "pontos": 47,
+   "saldo": -4
+  },
+  {
+   "temporada": 2022,
+   "aprov_casa": 68.4,
+   "aprov_fora": 33.3,
+   "pontos": 58,
+   "saldo": 0
+  },
+  {
+   "temporada": 2023,
+   "aprov_casa": 66.7,
+   "aprov_fora": 31.6,
+   "pontos": 56,
+   "saldo": 8
+  },
+  {
+   "temporada": 2024,
+   "aprov_casa": 43.9,
+   "aprov_fora": 29.8,
+   "pontos": 42,
+   "saldo": -6
+  }
+ ],
+ "athletico_periodos": [
+  {
+   "periodo": "grama sintética",
+   "local": "casa_baixada",
+   "jogos": 170,
+   "temporadas": 9,
+   "aproveitamento": 62.7,
+   "pct_vitorias": 54.7,
+   "gols_pro_por_jogo": 1.5,
+   "gols_contra_por_jogo": 0.84
+  },
+  {
+   "periodo": "grama sintética",
+   "local": "fora",
+   "jogos": 171,
+   "temporadas": 9,
+   "aproveitamento": 31.6,
+   "pct_vitorias": 23.4,
+   "gols_pro_por_jogo": 0.87,
+   "gols_contra_por_jogo": 1.29
+  },
+  {
+   "periodo": "grama natural",
+   "local": "casa_baixada",
+   "jogos": 207,
+   "temporadas": 11,
+   "aproveitamento": 65.5,
+   "pct_vitorias": 56.5,
+   "gols_pro_por_jogo": 1.73,
+   "gols_contra_por_jogo": 0.99
+  },
+  {
+   "periodo": "grama natural",
+   "local": "fora",
+   "jogos": 238,
+   "temporadas": 12,
+   "aproveitamento": 28.9,
+   "pct_vitorias": 21.8,
+   "gols_pro_por_jogo": 1.07,
+   "gols_contra_por_jogo": 1.74
+  }
+ ],
+ "liga_periodos": [
+  {
+   "periodo": "grama sintética",
+   "aprov_casa": 56.7,
+   "aprov_fora": 34.2
+  },
+  {
+   "periodo": "grama natural",
+   "aprov_casa": 59.6,
+   "aprov_fora": 31.8
+  }
+ ],
+ "ano_grama_sintetica": 2016
+}

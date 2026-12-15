@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fator casa no Brasileirão</title>
+  <meta name="description" content="Análise de 8.785 partidas do Brasileirão (2003-2024): quanto vale jogar em casa, e por que o Athletico-PR é o clube que mais depende disso.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header class="topo">
+      <p class="kicker">análise de dados · Brasileirão Série A</p>
+      <h1>Jogar em casa vale <span id="h-razao">quase o dobro</span> dos pontos</h1>
+      <p class="lead" id="lead">Carregando dados...</p>
+    </header>
+
+    <!-- 1. Números gerais -->
+    <section class="kpis" id="kpis" aria-label="Resumo geral"></section>
+
+    <!-- 2. Evolução por temporada -->
+    <section class="bloco">
+      <h2>O fator casa está diminuindo</h2>
+      <p id="txt-temporadas"></p>
+      <div class="legenda">
+        <span><i class="cor casa"></i>vitórias do mandante</span>
+        <span><i class="cor fora"></i>vitórias do visitante</span>
+        <span><i class="cor faixa"></i>temporada sem público (2020)</span>
+      </div>
+      <div class="grafico alto"><canvas id="g-temporadas" aria-label="Percentual de vitórias de mandantes e visitantes por temporada"></canvas></div>
+      <details><summary>ver tabela</summary><div class="tabela" id="t-temporadas"></div></details>
+    </section>
+
+    <!-- 3. Ranking de dependência do mando -->
+    <section class="bloco">
+      <h2>Quem mais depende de jogar em casa</h2>
+      <p id="txt-ranking"></p>
+      <div class="grafico ranking"><canvas id="g-ranking" aria-label="Diferença de aproveitamento em casa e fora por clube"></canvas></div>
+      <details><summary>ver tabela</summary><div class="tabela" id="t-ranking"></div></details>
+    </section>
+
+    <!-- 4. Athletico-PR -->
+    <section class="bloco destaque">
+      <p class="kicker vermelho">destaque · Athletico-PR</p>
+      <h2>A grama sintética da Baixada aumentou a vantagem?</h2>
+      <p id="txt-hipotese"></p>
+      <div class="legenda">
+        <span><i class="cor casa"></i>aproveitamento em casa</span>
+        <span><i class="cor fora"></i>aproveitamento fora</span>
+        <span><i class="cor faixa"></i>grama sintética (2016+)</span>
+      </div>
+      <div class="grafico alto"><canvas id="g-athletico" aria-label="Aproveitamento do Athletico-PR em casa e fora por temporada"></canvas></div>
+      <p class="nota">2012 sem dados: o clube disputou a Série B.</p>
+
+      <h3>Antes x depois, comparando com a liga</h3>
+      <div class="tabela" id="t-hipotese"></div>
+      <p class="conclusao" id="txt-conclusao"></p>
+    </section>
+
+    <section class="bloco metodo">
+      <h2>Como foi feito</h2>
+      <ol>
+        <li><strong>Python + pandas</strong> baixam e tratam as partidas: datas, a temporada 2020 que terminou em 2021, resultado e pontos de cada jogo e os 4 nomes que a Arena da Baixada já teve.</li>
+        <li>Os dados vão para um banco <strong>SQLite</strong>.</li>
+        <li>As análises são <strong>consultas SQL</strong> (CTEs, <code>UNION ALL</code>, funções de janela) que geram o <code>dados.json</code>.</li>
+        <li>Este painel lê o JSON e desenha os gráficos com <strong>Chart.js</strong>.</li>
+      </ol>
+      <p class="nota">Aproveitamento = pontos conquistados ÷ pontos disputados. Fonte: <a href="https://github.com/adaoduque/Brasileirao_Dataset" target="_blank" rel="noopener">Brasileirao_Dataset</a>.
+        Ranking considera clubes com 8+ temporadas na Série A entre 2003 e 2024.</p>
+    </section>
+
+    <footer>
+      por <a href="https://github.com/Enzoage16" target="_blank" rel="noopener">Enzo Age</a> ·
+      <a href="https://github.com/Enzoage16/dashboard-brasileirao" target="_blank" rel="noopener">código-fonte</a>
+    </footer>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
